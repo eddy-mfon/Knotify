@@ -14,8 +14,8 @@ test('lucide-react is pinned to a version that deduplicates class tokens', async
     fs.readFileSync(path.join(frontendRoot, 'package-lock.json'), 'utf8'),
   );
 
-  assert.equal(pkg.dependencies['lucide-react'], '^1.75.0');
-  assert.equal(lock.packages['node_modules/lucide-react']?.version, '1.75.0');
+  assert.equal(pkg.dependencies['lucide-react'], '^1.83.0');
+  assert.equal(lock.packages['node_modules/lucide-react']?.version, '1.83.0');
 
   const requirements = fs.readFileSync(
     path.join(repoRoot, 'Backend', 'requirements.txt'),
