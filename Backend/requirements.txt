@@ -3,8 +3,8 @@ sqlalchemy
 fastapi
 supabase
 typing
-uvicorn
+uvicorn==0.55.0
 pydantic-settings
-pwdlib[argon2]
+pwdlib[argon2]==0.4.2
 python-jose[cryptography]
 email-validator
