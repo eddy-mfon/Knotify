@@ -592,7 +592,7 @@ export default function LandingPage({
           </h2>
 
           <p className="cta-anim-item font-sans text-xs sm:text-sm md:text-base text-brand-primary/65 max-w-lg mx-auto mb-10 leading-relaxed">
-            Every tie is inspected, ironed, and ready for your lectures, halls, Sunday service, and Monday 8:00 AM presentations.
+            Every tie is inspected, ironed, and ready for your lectures, halls, Sunday service, and Monday 8:00 AM project defense.
           </p>
 
           {/* ── TIE GALLERY CAROUSEL (Sweeping Panoramic Format from Reference Image 0) ── */}
